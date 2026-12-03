@@ -4,6 +4,8 @@ Nostr relay transport for opaque [`mesh-kit`](https://github.com/forgesworn/mesh
 frames. It was extracted from Meatchat's proven relay lane without bringing
 Nostr into mesh-kit core.
 
+**Needs:** Node.js 20+, installed from Git. Nostr relays you supply and a Nostr signer (an ephemeral one is provided). No money, no account.
+
 The library owns the stable mechanics:
 
 - NIP-16 frame events with an opaque room tag;

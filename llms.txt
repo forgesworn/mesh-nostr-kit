@@ -2,6 +2,8 @@
 
 > mesh-kit defines a transport-agnostic mesh network abstraction but ships no transport. mesh-nostr-kit is the Nostr relay transport for it: NIP-16 frame events over an opaque room tag, AES-256-GCM room sealing, byte-safe recursive JSON for `Uint8Array` payloads, ordered seal/open chains, event/bridge deduplication, control/bulk publish pacing and silent-subscription recovery — extracted from Meatchat's proven relay lane without pulling Nostr into mesh-kit core.
 
+Needs: Node.js 20+, installed from Git. Nostr relays you supply and a Nostr signer (an ephemeral one is provided). No money, no account.
+
 GitHub: https://github.com/forgesworn/mesh-nostr-kit
 
 ESM-only. Single entry point — `mesh-nostr-kit` (no subpath exports). Requires Node.js 20+.
